@@ -8,6 +8,13 @@ snapshot and receipt shapes, strict repository/SHA validation, bounded HTTP,
 pagination helpers, and state normalization. Provider packages remain the
 owners of their URI schemes and authentication bindings.
 
+The canonical Forge digital-twin baseline, account-twin schema, protobuf
+contract, provider comparison, and decision policy live in
+[`uri-twin/uri-twin-forge`](https://github.com/uri-twin/uri-twin-forge), tagged
+independently from this transport package. This connector only produces live
+observations and operation receipts conforming to those contracts; it does not
+own or fork the twin definition.
+
 Normalized capabilities:
 
 - `forge.repository.snapshot`
