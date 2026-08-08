@@ -89,6 +89,8 @@ class ForgeHttpClient:
                 payload = json.loads(raw) if raw else {}
             except json.JSONDecodeError:
                 payload = {"message": "invalid_response"}
+            if error.code in expected:
+                return error.code, payload, dict(error.headers.items())
             raise ForgeHttpError(error.code, "forge_api_failed", payload) from error
         if status not in expected:
             raise ForgeHttpError(status, "forge_api_unexpected_status", payload)
