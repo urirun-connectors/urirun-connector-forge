@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urirun://schema/forge-operation-receipt/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "provider", "operation", "repository", "expected_head", "observed_before", "observed_after", "idempotency_key", "evidence_uri", "status"],
+  "properties": {
+    "schema": {"const": "urirun.forge-operation-receipt/v1"},
+    "provider": {"type": "string", "pattern": "^[a-z][a-z0-9-]+$"},
+    "operation": {"type": "string", "pattern": "^forge\\."},
+    "repository": {"type": "string", "minLength": 3},
+    "expected_head": {"type": "string", "pattern": "^[0-9a-f]{40}([0-9a-f]{24})?$"},
+    "observed_before": {"type": "string", "minLength": 1},
+    "observed_after": {"type": "string", "minLength": 1},
+    "idempotency_key": {"type": "string", "minLength": 1},
+    "evidence_uri": {"type": "string", "pattern": "^[a-z][a-z0-9+.-]*://"},
+    "status": {"enum": ["validated", "already_satisfied", "failed"]}
+  }
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urirun-connector-forge"
+version = "0.1.0"
+description = "Provider-neutral contracts, HTTP primitives, and receipts for urirun Git forge connectors"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{name = "if-uri"}]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["urirun_connector_forge*"]
+
+[tool.setuptools.package-data]
+urirun_connector_forge = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
