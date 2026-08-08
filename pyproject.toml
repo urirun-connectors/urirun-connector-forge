@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "urirun-connector-forge"
-version = "0.1.0"
+version = "0.2.0"
 description = "Provider-neutral contracts, HTTP primitives, and receipts for urirun Git forge connectors"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -19,7 +19,7 @@ where = ["."]
 include = ["urirun_connector_forge*"]
 
 [tool.setuptools.package-data]
-urirun_connector_forge = ["schemas/*.json"]
+urirun_connector_forge = ["proto/*.proto", "schemas/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

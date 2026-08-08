@@ -8,6 +8,7 @@ from .core import (
     require_ref,
     require_sha,
 )
+from .twin import account_twin, reject_secret_fields, twin_fact
 
 __all__ = [
     "ForgeHttpClient",
@@ -16,6 +17,9 @@ __all__ = [
     "repository_identity",
     "require_ref",
     "require_sha",
+    "account_twin",
+    "reject_secret_fields",
+    "twin_fact",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
