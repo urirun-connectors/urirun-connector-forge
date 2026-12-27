@@ -27,3 +27,8 @@ Every mutation must use an exact observed head and return a
 `urirun.forge-operation-receipt/v1` read-back receipt.
 
 Licensed under Apache-2.0.
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
